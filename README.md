@@ -1,5 +1,7 @@
 # Realest - Real Estate App
 
+**Live demo:** https://dhanyatha0105.github.io/realest-real-estate-app/
+
 This project is a single-page web application (SPA) prototype for a modern real estate platform. It serves as an MVP (Minimum Viable Product) focused on browsing properties in Bangalore, combining an interactive map interface with a detailed "Trust Report" for each listing.
 
 ## Key Features
